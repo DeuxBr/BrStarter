@@ -2,7 +2,7 @@
 
 <p align="center"><img src="affiches/en/1-banniere.png" alt="BrEconomy · banniere" width="800"></p>
 
-<p align="center"><b><a href="https://github.com/DeuxBr/BrStarter/releases/download/v1.0.0/BrEconomy-1.0.0.jar">Download BrEconomy 1.0.0</a></b> · <a href="README.md">Français</a> · <a href="../README.en.md">The whole pack</a></p>
+<p align="center"><b><a href="https://github.com/DeuxBr/BrStarter/releases/download/v1.0.0/BrEconomy-1.0.0.jar">Download BrEconomy 1.0.0</a></b> · <a href="https://www.spigotmc.org/resources/breconomy.142026/">Spigot</a> · <a href="README.md">Français</a> · <a href="../README.en.md">The whole pack</a></p>
 
 
 An automatic farm no longer ruins your economy: the more an item is sold, the less the shop pays for it, then its price recovers.

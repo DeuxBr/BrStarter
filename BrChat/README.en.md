@@ -2,7 +2,7 @@
 
 <p align="center"><img src="affiches/en/1-banniere.png" alt="BrChat · banniere" width="800"></p>
 
-<p align="center"><b><a href="https://github.com/DeuxBr/BrStarter/releases/download/v1.0.0/BrChat-1.0.0.jar">Download BrChat 1.0.0</a></b> · <a href="README.md">Français</a> · <a href="../README.en.md">The whole pack</a></p>
+<p align="center"><b><a href="https://github.com/DeuxBr/BrStarter/releases/download/v1.0.0/BrChat-1.0.0.jar">Download BrChat 1.0.0</a></b> · <a href="https://www.spigotmc.org/resources/brchat.142023/">Spigot</a> · <a href="README.md">Français</a> · <a href="../README.en.md">The whole pack</a></p>
 
 
 A chat where hovering a name tells you who you are talking to, where you can show off your sword, and where staff have their own channel.

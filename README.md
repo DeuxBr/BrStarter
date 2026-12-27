@@ -10,13 +10,13 @@
 <a href="BrSpawn/README.md"><img src="BrSpawn/affiches/fr/1-banniere.png" alt="BrSpawn"></a>
 <h3>BrSpawn · Les voyages</h3>
 <p>Menus de résidences et de warps, exploration au hasard, départs mis en scène.</p>
-<p><a href="BrSpawn/README.md">Découvrir</a> · <a href="https://github.com/DeuxBr/BrStarter/releases/download/v1.0.0/BrSpawn-1.0.0.jar">Télécharger</a></p>
+<p><a href="BrSpawn/README.md">Découvrir</a> · <a href="https://github.com/DeuxBr/BrStarter/releases/download/v1.0.0/BrSpawn-1.0.0.jar">Télécharger</a> · <a href="https://www.spigotmc.org/resources/brspawn.142022/">Spigot</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="BrChat/README.md"><img src="BrChat/affiches/fr/1-banniere.png" alt="BrChat"></a>
 <h3>BrChat · Le chat</h3>
 <p>Carte de joueur au survol, objet montré en main, canal d'équipe et filtre anti-spam.</p>
-<p><a href="BrChat/README.md">Découvrir</a> · <a href="https://github.com/DeuxBr/BrStarter/releases/download/v1.0.0/BrChat-1.0.0.jar">Télécharger</a></p>
+<p><a href="BrChat/README.md">Découvrir</a> · <a href="https://github.com/DeuxBr/BrStarter/releases/download/v1.0.0/BrChat-1.0.0.jar">Télécharger</a> · <a href="https://www.spigotmc.org/resources/brchat.142023/">Spigot</a></p>
 </td>
 </tr>
 <tr>
@@ -24,13 +24,13 @@
 <a href="BrModeration/README.md"><img src="BrModeration/affiches/fr/1-banniere.png" alt="BrModeration"></a>
 <h3>BrModeration · L'équipe</h3>
 <p>Sanctions en un clic, récidive calculée, signalements et immobilisation.</p>
-<p><a href="BrModeration/README.md">Découvrir</a> · <a href="https://github.com/DeuxBr/BrStarter/releases/download/v1.0.0/BrModeration-1.0.0.jar">Télécharger</a></p>
+<p><a href="BrModeration/README.md">Découvrir</a> · <a href="https://github.com/DeuxBr/BrStarter/releases/download/v1.0.0/BrModeration-1.0.0.jar">Télécharger</a> · <a href="https://www.spigotmc.org/resources/brmoderation.142024/">Spigot</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="BrClaims/README.md"><img src="BrClaims/affiches/fr/1-banniere.png" alt="BrClaims"></a>
 <h3>BrClaims · Les terrains</h3>
 <p>Un clic sur la carte et le terrain est protégé, nommé, avec ses propres règles.</p>
-<p><a href="BrClaims/README.md">Découvrir</a> · <a href="https://github.com/DeuxBr/BrStarter/releases/download/v1.0.0/BrClaims-1.0.0.jar">Télécharger</a></p>
+<p><a href="BrClaims/README.md">Découvrir</a> · <a href="https://github.com/DeuxBr/BrStarter/releases/download/v1.0.0/BrClaims-1.0.0.jar">Télécharger</a> · <a href="https://www.spigotmc.org/resources/brclaims.142025/">Spigot</a></p>
 </td>
 </tr>
 <tr>
@@ -38,7 +38,7 @@
 <a href="BrEconomy/README.md"><img src="BrEconomy/affiches/fr/1-banniere.png" alt="BrEconomy"></a>
 <h3>BrEconomy · L'argent</h3>
 <p>Boutique à la souris, panier de vente et prix qui suivent les ventes des joueurs.</p>
-<p><a href="BrEconomy/README.md">Découvrir</a> · <a href="https://github.com/DeuxBr/BrStarter/releases/download/v1.0.0/BrEconomy-1.0.0.jar">Télécharger</a></p>
+<p><a href="BrEconomy/README.md">Découvrir</a> · <a href="https://github.com/DeuxBr/BrStarter/releases/download/v1.0.0/BrEconomy-1.0.0.jar">Télécharger</a> · <a href="https://www.spigotmc.org/resources/breconomy.142026/">Spigot</a></p>
 </td>
 <td width="50%" valign="middle" align="center">
 <h3>Les cinq d'un coup</h3>

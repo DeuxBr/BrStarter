@@ -2,7 +2,7 @@
 
 <p align="center"><img src="affiches/fr/1-banniere.png" alt="BrEconomy · banniere" width="800"></p>
 
-<p align="center"><b><a href="https://github.com/DeuxBr/BrStarter/releases/download/v1.0.0/BrEconomy-1.0.0.jar">Télécharger BrEconomy 1.0.0</a></b> · <a href="README.en.md">English</a> · <a href="../README.md">Tout le pack</a></p>
+<p align="center"><b><a href="https://github.com/DeuxBr/BrStarter/releases/download/v1.0.0/BrEconomy-1.0.0.jar">Télécharger BrEconomy 1.0.0</a></b> · <a href="https://www.spigotmc.org/resources/breconomy.142026/">Spigot</a> · <a href="README.en.md">English</a> · <a href="../README.md">Tout le pack</a></p>
 
 Une économie qui respire : les prix de rachat suivent les ventes des joueurs, puis remontent seuls.
 

@@ -2,7 +2,7 @@
 
 <p align="center"><img src="affiches/en/1-banniere.png" alt="BrClaims · banniere" width="800"></p>
 
-<p align="center"><b><a href="https://github.com/DeuxBr/BrStarter/releases/download/v1.0.0/BrClaims-1.0.0.jar">Download BrClaims 1.0.0</a></b> · <a href="README.md">Français</a> · <a href="../README.en.md">The whole pack</a></p>
+<p align="center"><b><a href="https://github.com/DeuxBr/BrStarter/releases/download/v1.0.0/BrClaims-1.0.0.jar">Download BrClaims 1.0.0</a></b> · <a href="https://www.spigotmc.org/resources/brclaims.142025/">Spigot</a> · <a href="README.md">Français</a> · <a href="../README.en.md">The whole pack</a></p>
 
 
 The player opens the map, clicks a free square, and the land is theirs. They name it and decide what visitors may do there.

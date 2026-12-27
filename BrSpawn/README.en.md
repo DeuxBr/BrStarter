@@ -2,7 +2,7 @@
 
 <p align="center"><img src="affiches/en/1-banniere.png" alt="BrSpawn · banniere" width="800"></p>
 
-<p align="center"><b><a href="https://github.com/DeuxBr/BrStarter/releases/download/v1.0.0/BrSpawn-1.0.0.jar">Download BrSpawn 1.0.0</a></b> · <a href="README.md">Français</a> · <a href="../README.en.md">The whole pack</a></p>
+<p align="center"><b><a href="https://github.com/DeuxBr/BrStarter/releases/download/v1.0.0/BrSpawn-1.0.0.jar">Download BrSpawn 1.0.0</a></b> · <a href="https://www.spigotmc.org/resources/brspawn.142022/">Spigot</a> · <a href="README.md">Français</a> · <a href="../README.en.md">The whole pack</a></p>
 
 
 Your players find their places in a menu, set off with `/wild` and see their departure build up under their feet.

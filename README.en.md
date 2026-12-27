@@ -10,13 +10,13 @@
 <a href="BrSpawn/README.en.md"><img src="BrSpawn/affiches/en/1-banniere.png" alt="BrSpawn"></a>
 <h3>BrSpawn · Travel</h3>
 <p>Home and warp menus, random exploration, staged departures.</p>
-<p><a href="BrSpawn/README.en.md">Read more</a> · <a href="https://github.com/DeuxBr/BrStarter/releases/download/v1.0.0/BrSpawn-1.0.0.jar">Download</a></p>
+<p><a href="BrSpawn/README.en.md">Read more</a> · <a href="https://github.com/DeuxBr/BrStarter/releases/download/v1.0.0/BrSpawn-1.0.0.jar">Download</a> · <a href="https://www.spigotmc.org/resources/brspawn.142022/">Spigot</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="BrChat/README.en.md"><img src="BrChat/affiches/en/1-banniere.png" alt="BrChat"></a>
 <h3>BrChat · Chat</h3>
 <p>Player card on hover, held item display, staff channel and spam filter.</p>
-<p><a href="BrChat/README.en.md">Read more</a> · <a href="https://github.com/DeuxBr/BrStarter/releases/download/v1.0.0/BrChat-1.0.0.jar">Download</a></p>
+<p><a href="BrChat/README.en.md">Read more</a> · <a href="https://github.com/DeuxBr/BrStarter/releases/download/v1.0.0/BrChat-1.0.0.jar">Download</a> · <a href="https://www.spigotmc.org/resources/brchat.142023/">Spigot</a></p>
 </td>
 </tr>
 <tr>
@@ -24,13 +24,13 @@
 <a href="BrModeration/README.en.md"><img src="BrModeration/affiches/en/1-banniere.png" alt="BrModeration"></a>
 <h3>BrModeration · Staff</h3>
 <p>One-click punishments, repeat offences counted, reports and freeze.</p>
-<p><a href="BrModeration/README.en.md">Read more</a> · <a href="https://github.com/DeuxBr/BrStarter/releases/download/v1.0.0/BrModeration-1.0.0.jar">Download</a></p>
+<p><a href="BrModeration/README.en.md">Read more</a> · <a href="https://github.com/DeuxBr/BrStarter/releases/download/v1.0.0/BrModeration-1.0.0.jar">Download</a> · <a href="https://www.spigotmc.org/resources/brmoderation.142024/">Spigot</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="BrClaims/README.en.md"><img src="BrClaims/affiches/en/1-banniere.png" alt="BrClaims"></a>
 <h3>BrClaims · Land</h3>
 <p>Click the map and the land is protected, named, with its own rules.</p>
-<p><a href="BrClaims/README.en.md">Read more</a> · <a href="https://github.com/DeuxBr/BrStarter/releases/download/v1.0.0/BrClaims-1.0.0.jar">Download</a></p>
+<p><a href="BrClaims/README.en.md">Read more</a> · <a href="https://github.com/DeuxBr/BrStarter/releases/download/v1.0.0/BrClaims-1.0.0.jar">Download</a> · <a href="https://www.spigotmc.org/resources/brclaims.142025/">Spigot</a></p>
 </td>
 </tr>
 <tr>
@@ -38,7 +38,7 @@
 <a href="BrEconomy/README.en.md"><img src="BrEconomy/affiches/en/1-banniere.png" alt="BrEconomy"></a>
 <h3>BrEconomy · Money</h3>
 <p>Mouse-driven shop, sell basket and prices that follow what players sell.</p>
-<p><a href="BrEconomy/README.en.md">Read more</a> · <a href="https://github.com/DeuxBr/BrStarter/releases/download/v1.0.0/BrEconomy-1.0.0.jar">Download</a></p>
+<p><a href="BrEconomy/README.en.md">Read more</a> · <a href="https://github.com/DeuxBr/BrStarter/releases/download/v1.0.0/BrEconomy-1.0.0.jar">Download</a> · <a href="https://www.spigotmc.org/resources/breconomy.142026/">Spigot</a></p>
 </td>
 <td width="50%" valign="middle" align="center">
 <h3>All five at once</h3>

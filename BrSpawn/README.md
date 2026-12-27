@@ -2,7 +2,7 @@
 
 <p align="center"><img src="affiches/fr/1-banniere.png" alt="BrSpawn · banniere" width="800"></p>
 
-<p align="center"><b><a href="https://github.com/DeuxBr/BrStarter/releases/download/v1.0.0/BrSpawn-1.0.0.jar">Télécharger BrSpawn 1.0.0</a></b> · <a href="README.en.md">English</a> · <a href="../README.md">Tout le pack</a></p>
+<p align="center"><b><a href="https://github.com/DeuxBr/BrStarter/releases/download/v1.0.0/BrSpawn-1.0.0.jar">Télécharger BrSpawn 1.0.0</a></b> · <a href="https://www.spigotmc.org/resources/brspawn.142022/">Spigot</a> · <a href="README.en.md">English</a> · <a href="../README.md">Tout le pack</a></p>
 
 Vos joueurs voyagent en deux clics : menus de résidences et de warps, exploration au hasard, départs mis en scène.
 

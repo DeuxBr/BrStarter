@@ -2,7 +2,7 @@
 
 <p align="center"><img src="affiches/en/1-banniere.png" alt="BrModeration · banniere" width="800"></p>
 
-<p align="center"><b><a href="https://github.com/DeuxBr/BrStarter/releases/download/v1.0.0/BrModeration-1.0.0.jar">Download BrModeration 1.0.0</a></b> · <a href="README.md">Français</a> · <a href="../README.en.md">The whole pack</a></p>
+<p align="center"><b><a href="https://github.com/DeuxBr/BrStarter/releases/download/v1.0.0/BrModeration-1.0.0.jar">Download BrModeration 1.0.0</a></b> · <a href="https://www.spigotmc.org/resources/brmoderation.142024/">Spigot</a> · <a href="README.md">Français</a> · <a href="../README.en.md">The whole pack</a></p>
 
 
 The moderator picks the reason, BrModeration picks the length: each repeat offence goes one step up, so the whole team punishes alike.
